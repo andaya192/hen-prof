@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('back.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ffd6e7;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#ffd6e7;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding-top:80px;
+}
+
+.profile-pic{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #ffd6e7;
+    box-shadow:0 0 30px rgba(255,214,231,0.6);
+    margin-bottom:25px;
+    transition:0.4s;
+}
+
+.profile-pic:hover{
+    transform:scale(1.05);
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#ffe0ec;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+.section{
+    padding:100px 10%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#ffd6e7;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.socials{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.socials a{
+    background:#ffd6e7;
+    color:#5a1e1e;
+    padding:12px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.socials a:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MY PROFILE</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#food">Food</a>
+        <a href="#music">Music</a>
+        <a href="#movies">Movies</a>
+        <a href="#socials">Socials</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <img src="me.jpg" alt="Henna Profile" class="profile-pic">
+
+    <h1>Hello, I'm Henna!</h1>
+    <p>Welcome to my Personal Profile Website ❤️</p>
+
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <div class="card-content">
+            <p>
+                Hello! My name is Henna Andaya. I am 20 years old and was born on February 18, 2006.
+
+I am a friendly and outgoing person who enjoys meeting new people and building meaningful connections. I love communicating with others, sharing ideas, and learning from different perspectives and experiences.
+
+In my free time, I enjoy cooking, watching K-dramas and movies, and listening to podcasts. These activities allow me to relax, stay entertained, and discover new things. Recently, I have also developed an interest in reading books, as I enjoy exploring different stories, gaining knowledge, and broadening my understanding of the world.
+
+I believe that every interaction is an opportunity to learn and grow, and I am always excited to connect with people, discover new interests, and continue developing both personally and professionally.
+</p>
+        </div>
+    </div>
+</section>
+
+<section id="food" class="section">
+    <h2>Favorite Food</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="Sinigang.jpg" alt="Sinigang">
+            <div class="card-content">
+                <h3>sinigang</h3>
+                <p>Asim Kilig.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="shrimp.jpg" alt="Shrimp">
+            <div class="card-content">
+                <h3>Shrimp</h3>
+                <p>The best.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="buttered-chicken.jpg" alt="Buttered Chicken">
+            <div class="card-content">
+                <h3>Buttered Chicken</h3>
+                <p>comfort food.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="paksiw.jpg" alt="Paksiw">
+            <div class="card-content">
+                <h3>Paksiw</h3>
+                <p>comfort food.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="broccoli.jpg" alt="Broccoli">
+            <div class="card-content">
+                <h3>Broccoli</h3>
+                <p>comfort food.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="monggo.jpg" alt="Monggo">
+            <div class="card-content">
+                <h3>Monggo</h3>
+                <p>comfort food.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="music" class="section">
+    <h2>Favorite Music</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="Need you know.jpg" alt="Need you">
+            <div class="card-content">
+                <h3>Need you know</h3>
+                <p>Lady Antebellum</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="araw.jpg" alt="Araw">
+            <div class="card-content">
+                <h3>Araw-Araw</h3>
+                <p>Ben & Ben</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="drop dead.jpg" alt="Drop Dead">
+            <div class="card-content">
+                <h3>Drop Dead</h3>
+                <p>Olivia Rodrigo</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="lover.jpg" alt="Lover">
+            <div class="card-content">
+                <h3>Lover</h3>
+                <p>Taylor Swift</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="kill bill.jpg" alt="Kill Bill">
+            <div class="card-content">
+                <h3>Kill Bill</h3>
+                <p>Sza</p>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="ako nmn muna.jpg" alt="Ako Naman Muna">
+            <div class="card-content">
+                <h3>Ako naman muna</h3>
+                <p>angela ken</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="movies" class="section">
+    <h2>Favorite Movies & K-Dramas</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="k2.jpg" alt="The K2">
+            <div class="card-content">
+                <h3>The K2</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="kiss.jpg" alt="Playful Kiss">
+            <div class="card-content">
+                <h3>Playful Kiss</h3>
+            </div>
+        </div>
+
+ <div class="card">
+            <img src="dead.jpg" alt="walking dead">
+            <div class="card-content">
+                <h3>Walking Dead</h3>
+            </div>
+        </div>
+<div class="card">
+            <img src="world z.jpg" alt="world ward z">
+            <div class="card-content">
+                <h3>World War Z</h3>
+            </div>
+        </div>
+    </div>
+</section>
+     
+<section id="socials" class="section">
+    <h2>My Social Accounts</h2>
+
+    <div class="socials">
+        <a href="https://www.facebook.com/share/18fFwiVG6h/" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/aynnn_di?igsh=amxvNnBmeWRkbzRr" target="_blank">Instagram</a>
+    </div>
+</section>
